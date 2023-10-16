@@ -1,4 +1,4 @@
-[< Readme](https://github.com/kksoo0131/CreateSelectMap#readme)
+[< Readme](https://github.com/kksoo0131/A07_RoguelikeProject/tree/main#readme)
 
 # IBeviour
 
